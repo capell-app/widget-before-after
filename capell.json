@@ -46,6 +46,9 @@
             "class": "Capell\\WidgetBeforeAfter\\WidgetBeforeAfterContribution"
         }
     ],
+    "uninstall": {
+        "dataBehaviour": "keeps"
+    },
     "database": {
         "migrations": false,
         "settings": false,
