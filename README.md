@@ -9,7 +9,7 @@ Setting one up takes two uploads. Each photo gets a short label, such as "March"
 Nothing crops or lines the photos up for you, and two shots of the same size taken from the same spot work best. Each comparison holds one pair, and a page can carry several. If a visitor's browser blocks scripts, the two photos sit side by side, each with its label.
 
 - **Price and availability:** Check current availability and price on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-before-after).
-- **Licence:** Check the licence terms on the [Capell Marketplace listing](https://capell.app/marketplace/extensions/widget-before-after).
+- **Licence:** Published under MIT in `composer.json`.
 - **Requires:** `PHP ^8.4`, `capell-app/admin ^1.0`, `capell-app/core ^1.0.87`, `capell-app/frontend ^1.0.79`, `capell-app/layout-builder ^1.0.44`, `spatie/laravel-package-tools ^1.0`.
 - **Install:** `composer require capell-app/widget-before-after:@beta`.
 

@@ -2,7 +2,7 @@
     "name": "capell-app/widget-before-after",
     "description": "Before and after photo comparison widget for Capell pages, with labels and a slider visitors drag to reveal the change. Needs Layout Builder.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "require": {
         "php": "^8.4",
         "capell-app/admin": "^1.0",

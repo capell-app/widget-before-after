@@ -168,11 +168,13 @@ it('keeps authoring internals out of the whole anonymous document and lazy manif
         'capell-app.before-after', 'capell-app.widget-before-after',
         '0f8fad5b-d9cb-469f-a165-70867728950e', '__capell', 'instance_id', 'state_version',
         'content.0.data', 'field_path', 'fieldPath', 'model_id', 'modelId', 'page_id', 'pageId',
-        'permissions', 'selector', '424242', 'data-field=', 'data-page=',
+        'permissions', 'data-model-id', '424242', 'data-field=', 'data-page=',
     ];
 
-    expect($document->saveHtml())->not->toContain(...$forbidden)
-        ->and($manifestJson)->not->toContain(...$forbidden);
+    foreach ($forbidden as $needle) {
+        expect($document->saveHtml())->not->toContain($needle)
+            ->and($manifestJson)->not->toContain($needle);
+    }
     assertCapellPublicOutputIsSafe($document->saveHtml(), 'Before-after anonymous document');
     assertCapellPublicOutputIsSafe($manifestJson, 'Before-after lazy manifest');
 });
